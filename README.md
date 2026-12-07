@@ -85,9 +85,6 @@ Créer un fichier `.env` à la racine du projet et ajouter :
 
     npm start
 
-L'application sera accessible à l'adresse :
-
-    http://localhost:3000
 
 ## 👩‍💻 Auteur
 
