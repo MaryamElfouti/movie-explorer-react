@@ -1,70 +1,94 @@
-# Getting Started with Create React App
+# 🎬 Movie Explorer
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 📌 Description
 
-## Available Scripts
+Movie Explorer est une application web développée avec React.js. Elle permet aux utilisateurs de découvrir et d'explorer différents films à travers une interface simple, moderne et intuitive.
 
-In the project directory, you can run:
+L'application offre la possibilité de consulter les films populaires, les films les mieux notés, de rechercher des films et de découvrir leurs détails ainsi que leurs bandes-annonces.
 
-### `npm start`
+## ✨ Fonctionnalités
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Affichage des films populaires (Popular Movies).
+- Affichage des films les mieux notés (Top Rated Movies).
+- Consultation des détails des films (Movie Details).
+- Recherche de films (Search Movies).
+- Affichage des bandes-annonces (Movie Trailers).
+- Visualisation des vidéos YouTube associées aux films.
+- Navigation entre les différentes pages de l'application.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🛠️ Technologies utilisées
 
-### `npm test`
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Axios
+- React Router DOM
+- TMDB API
+- YouTube
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 📸 Screenshots
 
-### `npm run build`
+### 1. Home Page
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+![Home Page](./screenshots/Home.PNG)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 2. Popular Movies
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+![Popular Movies](./screenshots/Popular.PNG)
 
-### `npm run eject`
+### 3. Popular Movies Cards
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+![Popular Movies Cards](./screenshots/Cartes-Popular.PNG)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### 4. Top Rated Movies
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+![Top Rated Movies](./screenshots/TopRated.PNG)
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### 5. Top Rated Movies Cards
 
-## Learn More
+![Top Rated Movies Cards](./screenshots/cartes%20TopRated.PNG)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### 6. Movie Trailer
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+![Movie Trailer](./screenshots/movie-trailer.PNG)
 
-### Code Splitting
+### 7. Movie Trailer - Second View
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+![Movie Trailer Second View](./screenshots/movie-trailer2.PNG)
 
-### Analyzing the Bundle Size
+### 8. YouTube Trailer
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+![YouTube Trailer](./screenshots/youtube%20Trailer.PNG)
 
-### Making a Progressive Web App
+## ⚙️ Installation et lancement
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### 1. Cloner le projet
 
-### Advanced Configuration
+    git clone URL_DU_PROJET
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### 2. Accéder au dossier du projet
 
-### Deployment
+    cd movies-react
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### 3. Installer les dépendances
 
-### `npm run build` fails to minify
+    npm install
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### 4. Configurer la clé API
+
+Créer un fichier `.env` à la racine du projet et ajouter :
+
+    REACT_APP_TMDB_API_KEY=votre_cle_api
+
+### 5. Lancer l'application
+
+    npm start
+
+L'application sera accessible à l'adresse :
+
+    http://localhost:3000
+
+## 👩‍💻 Auteur
+
+Projet réalisé dans le cadre d'un travail pratique.
