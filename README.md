@@ -65,7 +65,7 @@ L'application offre la possibilité de consulter les films populaires, les films
 
 ### 1. Cloner le projet
 
-    git clone URL_DU_PROJET
+    git clone https://github.com/MaryamElfouti/movie-explorer-react
 
 ### 2. Accéder au dossier du projet
 
