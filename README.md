@@ -5,6 +5,11 @@
 Movie Explorer est une application web développée avec React.js. Elle permet aux utilisateurs de découvrir et d'explorer différents films à travers une interface simple, moderne et intuitive.
 
 L'application offre la possibilité de consulter les films populaires, les films les mieux notés, de rechercher des films et de découvrir leurs détails ainsi que leurs bandes-annonces.
+## Démo en ligne
+
+Vous pouvez découvrir et tester l'application directement en ligne grâce au lien suivant :
+
+**Lien de l'application :** [Movie Explorer](https://movie-explorer-react-omega.vercel.app/)
 
 ## ✨ Fonctionnalités
 
