@@ -75,13 +75,8 @@ L'application offre la possibilité de consulter les films populaires, les films
 
     npm install
 
-### 4. Configurer la clé API
 
-Créer un fichier `.env` à la racine du projet et ajouter :
-
-    REACT_APP_TMDB_API_KEY=votre_cle_api
-
-### 5. Lancer l'application
+### 4. Lancer l'application
 
     npm start
 
